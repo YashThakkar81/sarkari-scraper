@@ -19,7 +19,7 @@ permissions:
 
 # Never let two runs overlap (a second run waits for the first one).
 concurrency:
-  group: scraper
+  group: scraper-run2
   cancel-in-progress: false
 
 jobs:
